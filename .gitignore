@@ -1,0 +1,15 @@
+# Virtual environment (anyone can recreate it)
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Model weights (large, re-downloadable)
+*.pt
+models/
+
+# Data, outputs and personal photos
+data/
+outputs/
+test_images/

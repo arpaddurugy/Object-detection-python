@@ -1,0 +1,6 @@
+usecase: general
+classes: []          # empty: the pretrained model already knows its 80 classes
+model: yolov8n.pt
+imgsz: 640
+device: cpu
+conf: 0.25
